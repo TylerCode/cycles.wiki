@@ -7,6 +7,7 @@ Just wanted to have a place to jot down a simple roadmap
 
 ## 0.5: 
 - Adding tabs for high level overview, memory info, network usage
+- Flat icon
 
 ## 0.6:
 - Adding (hopefully) gpu usage tab
