@@ -17,6 +17,18 @@ These are also using CI currently and every time a push is done the --edge branc
 
 For now, this is a manual process but will be improved. 
 
+In preparation, the latest https://github.com/TylerCode/cycles/actions/workflows/archive-repo.yml artifacts need to be downloaded, extracted, and put somewhere that a link can be obtained. (It's super janky but after a few releases we'll just make the whole thing into an action and not do this anymore)
+
+A checksum also needs to be performed so that it can be used for the build
+
+```
+sha256sum repo-archive.tar.gz
+```
+
+Take the link and she sha256sum into the `us.tylerc.cycles.yaml` file. 
+
+
+
 ```
 flatpak install -y flathub org.flatpak.Builder
 flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
